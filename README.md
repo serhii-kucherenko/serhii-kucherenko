@@ -2,9 +2,9 @@
 
 <img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
 
-<p><em>Founding full-stack engineer. Recent work: agent memory, Claude Code account tooling, design sites, LAN input sharing, app annotation SDKs, Figma token PRs, AI build loops, issue mining, and method labs.</em></p>
+<p><em>Founding full-stack engineer. Lately: persistent agent memory, Claude account tooling, design sites, LAN input, app annotation, Figma tokens, AI build loops, issue mining, and method labs.</em></p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=58A6FF&width=500&lines=Agent+memory+%7C+Claude+account+tooling+%7C+design+sites;LAN+input+sharing+%7C+annotation+SDKs+%7C+Figma+token+PRs;AI+build+loops+%7C+issue+mining+%7C+method+labs)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=58A6FF&width=500&lines=Persistent+agent+memory+%7C+Claude+account+tooling+%7C+design+sites;LAN+input+sharing+%7C+app+annotation+%7C+Figma+tokens;AI+build+loops+%7C+issue+mining+%7C+method+labs)](https://git.io/typing-svg)
 
 [![Linkedin: Serhii Kucherenko](https://img.shields.io/badge/-Serhii%20Kucherenko-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/serhii-kucherenko/)
 ![GitHub followers](https://img.shields.io/github/followers/serhii-kucherenko?label=Follow&style=social)
@@ -76,11 +76,11 @@
 <!-- PROJECTS_START -->
 | Project | What it does | Language |
 |---------|-------------|----------|
-| [agent-memory-system](https://github.com/serhii-kucherenko/agent-memory-system) | Teaches LLM agents persistent memory in four steps | Python |
-| [cleon](https://github.com/serhii-kucherenko/cleon) | Keeps Claude Code sessions going across multiple accounts | Shell |
+| [agent-memory-system](https://github.com/serhii-kucherenko/agent-memory-system) | Shows LLM agents persistent memory from keywords to LangGraph | Python |
+| [cleon](https://github.com/serhii-kucherenko/cleon) | Rotates Claude Code chats across accounts when limits hit | Shell |
 | [marchenko.design](https://github.com/serhii-kucherenko/marchenko.design) | Runs a personal design site built with Next.js | TypeScript |
-| [hop](https://github.com/serhii-kucherenko/hop) | Shares one keyboard and mouse across local machines | Rust |
-| [loupe](https://github.com/serhii-kucherenko/loupe) | Turns app annotations into screenshots, comments, and API traces | Swift |
+| [hop](https://github.com/serhii-kucherenko/hop) | Shares one keyboard and mouse across Mac and Windows | Rust |
+| [loupe](https://github.com/serhii-kucherenko/loupe) | Captures app elements, screenshots, comments, and API calls | Swift |
 <!-- PROJECTS_END -->
 
 ---
@@ -127,11 +127,11 @@ $ █
 
 [![My Skills](https://skillicons.dev/icons?i=ts,python,swift,rust,js,git,bash,figma,react,nextjs,tailwind,nodejs,fastapi,postgres,docker,vercel,pnpm,npm&perline=7)](https://skillicons.dev)
 
-**Languages:** TypeScript, Python, Swift, Rust, JavaScript, and shell. Recent repos cover persistent memory agents, Claude Code account tooling, Next.js design sites, LAN utilities, app annotation SDKs, Figma token sync, AI build loops, issue mining, and method labs.
+**Languages:** TypeScript, Python, Swift, Rust, JavaScript, and shell. Recent repos cover persistent agent memory, Claude account tooling, Next.js design sites, LAN input, app annotation, Figma tokens, AI build loops, issue mining, and method labs.
 
-**Frontend:** React, Tailwind, Next.js, Expo, and React Native for design sites, token sync demos, and workflow dashboards. SwiftUI for annotation tools.
+**Frontend:** React, Tailwind, Next.js, Expo, and React Native for design sites, token demos, and workflow dashboards. SwiftUI for annotation tools.
 
-**Backend:** Node.js and Python for build loops, method labs, issue mining, and account CLIs. Rust for LAN input. Swift packages for macOS and iPadOS annotation. Typer, Pydantic, httpx, and Cheerio when a script is enough.
+**Backend:** Node.js and Python for build loops, method labs, issue mining, and account CLIs. Rust for LAN input. Swift packages for macOS and iPadOS annotation. Typer, Pydantic, httpx, and Cheerio when scripts are enough.
 
 **Databases:** Quiet lately. Qdrant for memory demos; PostgreSQL when a product needs it.
 
@@ -143,7 +143,7 @@ $ █
 - AI agents · build loops · method benchmarks · review checks
 - Figma agent memory · prompt harnesses
 
-**Domain:** Persistent agent memory · Claude Code account tooling · Next.js design sites · LAN input sharing · app annotation SDKs · Figma token PRs · AI build loops · issue mining · AI method labs.
+**Domain:** Persistent agent memory · Claude account tooling · Next.js design sites · LAN input sharing · app annotation SDKs · Figma tokens · AI build loops · issue mining · AI method labs.
 
 ---
 
