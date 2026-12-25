@@ -75,11 +75,11 @@
 <!-- PROJECTS_START -->
 | Project | What it does | Language |
 |---------|-------------|----------|
-| [agent-memory-system](https://github.com/serhii-kucherenko/agent-memory-system) | Walks LLM agents from keyword memory to LangGraph context | Python |
 | [cleon](https://github.com/serhii-kucherenko/cleon) | Keeps Claude Code chats moving across accounts after limits | Shell |
 | [marchenko.design](https://github.com/serhii-kucherenko/marchenko.design) | Runs a personal design portfolio site on Next.js | TypeScript |
 | [hop](https://github.com/serhii-kucherenko/hop) | Shares one keyboard and mouse across Mac and Windows over LAN | Rust |
 | [loupe](https://github.com/serhii-kucherenko/loupe) | Annotates running apps with elements, screenshots, comments, and API traces | Swift |
+| [expo-figma-tokens](https://github.com/serhii-kucherenko/expo-figma-tokens) | Turns Figma token versions into Expo pull requests | JavaScript |
 <!-- PROJECTS_END -->
 
 ---
