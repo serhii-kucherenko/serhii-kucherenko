@@ -2,9 +2,9 @@
 
 <img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
 
-<p><em>Founding full-stack engineer. Recent work: persistent agent memory, Claude account rotation, design sites, LAN input, app annotation, Figma tokens, AI build loops, issue mining, and method labs.</em></p>
+<p><em>Founding full-stack engineer. Recent work: persistent agent memory, Claude Code failover, Next.js design site, LAN input, app annotation, Figma tokens, AI build loops, issue mining, and method labs.</em></p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=58A6FF&width=500&lines=Persistent+agent+memory+%7C+Claude+account+rotation+%7C+design+sites;LAN+input+sharing+%7C+app+annotation+%7C+Figma+tokens;AI+build+loops+%7C+issue+mining+%7C+method+labs)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=58A6FF&width=500&lines=Persistent+agent+memory+%7C+Claude+Code+failover+%7C+design+site;LAN+input+sharing+%7C+app+annotation+%7C+Figma+tokens;AI+build+loops+%7C+issue+mining+%7C+method+labs)](https://git.io/typing-svg)
 
 [![Linkedin: Serhii Kucherenko](https://img.shields.io/badge/-Serhii%20Kucherenko-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/serhii-kucherenko/)
 ![GitHub followers](https://img.shields.io/github/followers/serhii-kucherenko?label=Follow&style=social)
@@ -76,7 +76,7 @@
 | Project | What it does | Language |
 |---------|-------------|----------|
 | [agent-memory-system](https://github.com/serhii-kucherenko/agent-memory-system) | Teaches persistent memory for agents, from keywords to LangGraph | Python |
-| [cleon](https://github.com/serhii-kucherenko/cleon) | Keeps Claude Code chats moving across accounts after limits | Shell |
+| [cleon](https://github.com/serhii-kucherenko/cleon) | Keeps Claude Code chats moving when one account hits limits | Shell |
 | [marchenko.design](https://github.com/serhii-kucherenko/marchenko.design) | Runs a personal design portfolio site on Next.js | TypeScript |
 | [hop](https://github.com/serhii-kucherenko/hop) | Shares one keyboard and mouse across Mac and Windows | Rust |
 | [loupe](https://github.com/serhii-kucherenko/loupe) | Annotates apps with screenshots, elements, comments, and API traces | Swift |
@@ -126,9 +126,9 @@ $ █
 
 [![My Skills](https://skillicons.dev/icons?i=ts,python,swift,rust,js,git,bash,figma,react,nextjs,tailwind,nodejs,fastapi,postgres,docker,vercel,pnpm,npm&perline=7)](https://skillicons.dev)
 
-**Languages:** TypeScript, Python, Shell, Swift, Rust, and JavaScript. Recent repos are mostly persistent agent memory, Claude account rotation, Next.js design sites, LAN input, app annotation, Figma tokens, AI build loops, issue mining, and method labs.
+**Languages:** TypeScript, Python, Shell, Swift, Rust, and JavaScript. Recent repos are mostly persistent agent memory, Claude Code failover, a Next.js design site, LAN input, app annotation, Figma tokens, AI build loops, issue mining, and method labs.
 
-**Frontend:** React, Tailwind, Next.js, Expo, and React Native for design sites, token demos, and workflow dashboards. SwiftUI for annotation tools.
+**Frontend:** React, Tailwind, Next.js, Expo, and React Native for a design site, token demos, and workflow dashboards. SwiftUI for annotation tools.
 
 **Backend:** Node.js and Python for build loops, issue mining, memory tutorials, method labs, and account CLIs. Rust for LAN input. Swift packages for macOS and iPadOS annotation. Typer, Pydantic, httpx, and shell when scripts are enough.
 
@@ -142,7 +142,7 @@ $ █
 - AI agents · build loops · method benchmarks · review checks
 - Figma agent memory · prompt harnesses
 
-**Domain:** Persistent agent memory · Claude account rotation · Next.js design sites · LAN input sharing · app annotation SDKs · Figma tokens · AI build loops · issue mining · AI method labs.
+**Domain:** Persistent agent memory · Claude Code failover · Next.js design site · LAN input sharing · app annotation SDKs · Figma tokens · AI build loops · issue mining · AI method labs.
 
 ---
 
