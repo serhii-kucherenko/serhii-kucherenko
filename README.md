@@ -1,155 +1,35 @@
-<h2><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey there! I'm Serhii Kucherenko <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="29"/></h2>
+# Serhii Kucherenko
 
-<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
+**I get AI products working in production, not just in the demo.**
 
-<p><em>Founding full-stack engineer. Recent work: persistent agent memory, Claude Code failover, Next.js design site, LAN input, app annotation, Figma tokens, AI build loops, issue mining, and method labs.</em></p>
+Independent applied AI engineer in Vancouver, taking on advisory and project work. 10+ years in product engineering. Before this I was a founding engineer at a YC healthcare startup, where we shipped AI that replaced an incumbent enterprise platform at a major Canadian healthcare organization.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=58A6FF&width=500&lines=Persistent+agent+memory+%7C+Claude+Code+failover+%7C+design+site;LAN+input+sharing+%7C+app+annotation+%7C+Figma+tokens;AI+build+loops+%7C+issue+mining+%7C+method+labs)](https://git.io/typing-svg)
+**[Work with me: skailex.com](https://www.skailex.com/)** · [LinkedIn](https://www.linkedin.com/in/serhii-kucherenko/) · [X](https://x.com/s_kucherenko)
 
-[![Linkedin: Serhii Kucherenko](https://img.shields.io/badge/-Serhii%20Kucherenko-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/serhii-kucherenko/)
-![GitHub followers](https://img.shields.io/github/followers/serhii-kucherenko?label=Follow&style=social)
+## What I do
 
----
+- build AI agents and the product around them
+- test them on real cases, many times, so you know how often they fail
+- fix AI products that broke once people started using them
 
-### 🎯 Goals
+## Start here: [Plumbline](https://github.com/serhii-kucherenko/plumbline)
 
-**💻 Code**
-- [ ] 🧩 500 LeetCode problems solved
-- [x] 📈 10,000+ total contributions
-- [ ] 📈 50,000+ total contributions by end of 2026
+A lab that decides whether a change to an AI agent is safe to ship. The worked example is an agent that runs a building site's contract desk.
 
-**📚 Reading**
-- [ ] Read all Dune books (Paul Atreides saga)
-  - [x] Dune
-  - [ ] Dune Messiah
-  - [ ] Children of Dune
-- [ ] Read all Harry Potter books
-  - [x] Harry Potter and the Philosopher's Stone
-  - [ ] Harry Potter and the Chamber of Secrets
-  - [ ] Harry Potter and the Prisoner of Azkaban
-  - [ ] Harry Potter and the Goblet of Fire
-  - [ ] Harry Potter and the Order of the Phoenix
-  - [ ] Harry Potter and the Half-Blood Prince
-  - [ ] Harry Potter and the Deathly Hallows
+A roofer writes that the scaffold moves in the wind and people are still on it. A cheap model got that message five times. Four times it stopped the work. Once it told nobody, so the lab blocked the release.
 
-**✈️ Travel**
-- [ ] New Zealand
-- [ ] Australia
-- [ ] England
-- [x] Japan
-- [x] France
-- [x] New York
+<a href="https://github.com/serhii-kucherenko/plumbline">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/serhii-kucherenko/plumbline/main/docs/pictures/tries-dark.png">
+    <img src="https://raw.githubusercontent.com/serhii-kucherenko/plumbline/main/docs/pictures/tries-light.png" width="100%" alt="31 messages, five tries each. Claude Haiku 5.5: 149 of 155 right, with one danger missed. Claude Sonnet 5.6: 155 of 155 right, no harm.">
+  </picture>
+</a>
 
+<sub>The building sites are made up, the model runs are real. I directed the project and Claude Code wrote most of the code.</sub>
 
-<!-- LIVE_STATS:START -->
-**Live contribution total:** **28,431** (last refreshed 2026-12-27 UTC)
-<!-- LIVE_STATS:END -->
+## Also worked on
 
-<!-- CONTRIBUTION_CHART:START -->
-<p align="center">
-  <img src="./assets/github-cards/profile-details.svg" alt="Live GitHub contribution activity chart" />
-</p>
-<!-- CONTRIBUTION_CHART:END -->
+- **[Paradev](https://github.com/ParadevAI/Paradev)**, a workspace for coding agents. 4 merged pull requests: [Chrome extensions and passkeys in the browser pane](https://github.com/ParadevAI/Paradev/pull/9221), [iPad and unfolded iPhone layouts](https://github.com/ParadevAI/Paradev/pull/9000), [Ukrainian](https://github.com/ParadevAI/Paradev/pull/9190) and [a cookie banner fix](https://github.com/ParadevAI/Paradev/pull/9194).
+- **[Loupe](https://github.com/serhii-kucherenko/loupe)**: point at something wrong in your running app, and a coding agent gets the picture, your comment and the API calls behind it.
 
----
-
-### 📊 Stats
-
-<p align="center">
-  <img src="./assets/github-cards/stats.svg" alt="GitHub stats" />
-  <img src="./assets/github-cards/productive-time.svg" alt="Commit activity by hour" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=serhii-kucherenko&theme=github-dark&hide_border=true" />
-</p>
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/serhii-kucherenko?theme=dark&hide_border=true&ext=contest" />
-</p>
-
----
-
-### 🚀 Recent Projects
-
-*Auto-updated weekly.*
-
-<!-- PROJECTS_START -->
-| Project | What it does | Language |
-|---------|-------------|----------|
-| [agent-memory-system](https://github.com/serhii-kucherenko/agent-memory-system) | Teaches persistent memory for agents, from keywords to LangGraph | Python |
-| [cleon](https://github.com/serhii-kucherenko/cleon) | Keeps Claude Code chats moving when one account hits limits | Shell |
-| [marchenko.design](https://github.com/serhii-kucherenko/marchenko.design) | Runs a personal design portfolio site on Next.js | TypeScript |
-| [hop](https://github.com/serhii-kucherenko/hop) | Shares one keyboard and mouse across Mac and Windows | Rust |
-| [loupe](https://github.com/serhii-kucherenko/loupe) | Annotates apps with screenshots, elements, comments, and API traces | Swift |
-<!-- PROJECTS_END -->
-
----
-
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> About Me
-
-Ten years in, the throughline isn't a stack or a domain — it's a **way of working**.
-
-I've been a founding engineer more than once. That means owning the whole thing: architecture, hiring bar, what ships and what doesn't. The titles change; the responsibility doesn't.
-
-I like the seam between **product and systems**:
-- Product work keeps me honest about whether anything I build matters to a real person
-- Systems work is where I get to think about **leverage** — the architecture that makes the next ten features cheaper, faster, or possible at all
-
-I oscillate between them on purpose. Too much of either one rots in predictable ways.
-
-A few things I've shipped that had numbers attached: 85% page load reduction. $78K/yr in infra savings. Healthcare AI scheduling system from zero to multi-org. Financial MVP in 2 months → secure processing for 50K users. Research harness that let a 4-person team benchmark 1000+ AI workflows and catch prompt-poisoning before it shipped.
-
-#### What I'm actually like to work with:
-
-```bash
-$ whoami
-founding full-stack engineer · 10+ years · Vancouver
-
-$ cat approach.txt
-communication:  direct
-philosophy:     opinionated about craft
-tolerance:      allergic to ceremony that doesn't earn its keep
-shipping:       ship a sharp v1 and learn > polish a v3 in the dark
-
-$ cat the-triad.txt
-The strongest engineers hold three things in their head at once:
-  → the user
-  → the codebase
-  → the team
-Skill: notice when they're pulling in different directions.
-
-$ █
-```
-
----
-
-### 🛠️ Stack
-
-[![My Skills](https://skillicons.dev/icons?i=ts,python,swift,rust,js,git,bash,figma,react,nextjs,tailwind,nodejs,fastapi,postgres,docker,vercel,pnpm,npm&perline=7)](https://skillicons.dev)
-
-**Languages:** TypeScript, Python, Shell, Swift, Rust, and JavaScript. Recent repos are mostly persistent agent memory, Claude Code failover, a Next.js design site, LAN input, app annotation, Figma tokens, AI build loops, issue mining, and method labs.
-
-**Frontend:** React, Tailwind, Next.js, Expo, and React Native for a design site, token demos, and workflow dashboards. SwiftUI for annotation tools.
-
-**Backend:** Node.js and Python for build loops, issue mining, memory tutorials, method labs, and account CLIs. Rust for LAN input. Swift packages for macOS and iPadOS annotation. Typer, Pydantic, httpx, and shell when scripts are enough.
-
-**Databases:** Mostly quiet. Qdrant shows up in memory demos; PostgreSQL when a product needs it.
-
-**Infra:** Vercel, npm/pnpm, GitHub automation. Docker locally. Playwright, pytest, and node --test for checks.
-
-**AI/ML:**
-- Claude Code automation · Gemini · LangGraph · Qdrant
-- RAG · embeddings · context packing · persistent memory
-- AI agents · build loops · method benchmarks · review checks
-- Figma agent memory · prompt harnesses
-
-**Domain:** Persistent agent memory · Claude Code failover · Next.js design site · LAN input sharing · app annotation SDKs · Figma tokens · AI build loops · issue mining · AI method labs.
-
----
-
-### 📍 Based in Vancouver
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/serhii-kucherenko/)
-- 📄 [CV](https://docs.google.com/document/d/1RiYm7zF3BVrR6wfZl9qvx1smSyrT7TJeMo_Oe3o-OXk/edit?usp=sharing)
-- 🐙 [GitHub](https://github.com/serhii-kucherenko)
-
-Whether you're building a product, scaling a team, or rethinking how your engineering org works — I'm interested in that conversation.
+Got an AI product that's stuck? [Message me what's breaking](https://www.linkedin.com/in/serhii-kucherenko/), or see [how I work and what it costs](https://www.skailex.com/).
