@@ -27,6 +27,18 @@ A roofer writes that the scaffold moves in the wind and people are still on it. 
 
 <sub>The building sites are made up, the model runs are real. I directed the project and Claude Code wrote most of the code.</sub>
 
+## Then hear this: [Clinic line](https://github.com/serhii-kucherenko/clinic-line)
+
+A phone AI for clinics that tells you when it can't hear you.
+
+A caller said "shortness of breath". On a bad line the AI wrote "we are the children of God", and booked a normal visit. Here two different AIs write down every call. When they don't match, the line asks again instead of guessing. [Listen to the calls](https://serhii-kucherenko.github.io/clinic-line/).
+
+<a href="https://serhii-kucherenko.github.io/clinic-line/">
+  <img src="https://raw.githubusercontent.com/serhii-kucherenko/clinic-line/main/docs/first-screen.png" width="100%" alt="Three message slips for the same call: what the caller said, what one phone AI wrote down, stamped lost and nobody knows, and the clinic line, which noticed that it can't hear.">
+</a>
+
+<sub>The calls are practice consultations played by doctors and volunteers. Plumbline tests every change to the line.</sub>
+
 ## Also worked on
 
 - **[Paradev](https://github.com/ParadevAI/Paradev)**, a workspace for coding agents. 4 merged pull requests: [Chrome extensions and passkeys in the browser pane](https://github.com/ParadevAI/Paradev/pull/9221), [iPad and unfolded iPhone layouts](https://github.com/ParadevAI/Paradev/pull/9000), [Ukrainian](https://github.com/ParadevAI/Paradev/pull/9190) and [a cookie banner fix](https://github.com/ParadevAI/Paradev/pull/9194).
