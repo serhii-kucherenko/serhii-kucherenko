@@ -12,7 +12,19 @@ Independent applied AI engineer in Vancouver, taking on advisory and project wor
 - test them on real cases, many times, so you know how often they fail
 - fix AI products that broke once people started using them
 
-## Start here: [Plumbline](https://github.com/serhii-kucherenko/plumbline)
+## Start here: [Clinic line](https://github.com/serhii-kucherenko/clinic-line)
+
+A phone AI for clinics that tells you when it can't hear you.
+
+A caller said "shortness of breath". On a bad line the AI wrote "we are the children of God", and booked a normal visit. Here two different AIs write down every call. When they don't match, the line asks again instead of guessing. [Listen to the calls](https://serhii-kucherenko.github.io/clinic-line/).
+
+<a href="https://serhii-kucherenko.github.io/clinic-line/">
+  <img src="https://raw.githubusercontent.com/serhii-kucherenko/clinic-line/main/docs/first-screen.png" width="100%" alt="Three message slips for the same call: what the caller said, what one phone AI wrote down, stamped lost and nobody knows, and the clinic line, which noticed that it can't hear.">
+</a>
+
+<sub>The calls are practice consultations played by doctors and volunteers. [Plumbline](https://github.com/serhii-kucherenko/plumbline), below, tests every change to the line.</sub>
+
+## How I test it: [Plumbline](https://github.com/serhii-kucherenko/plumbline)
 
 A lab that decides whether a change to an AI agent is safe to ship. The worked example is an agent that runs a building site's contract desk.
 
@@ -26,18 +38,6 @@ A roofer writes that the scaffold moves in the wind and people are still on it. 
 </a>
 
 <sub>The building sites are made up, the model runs are real. I directed the project and Claude Code wrote most of the code.</sub>
-
-## Then hear this: [Clinic line](https://github.com/serhii-kucherenko/clinic-line)
-
-A phone AI for clinics that tells you when it can't hear you.
-
-A caller said "shortness of breath". On a bad line the AI wrote "we are the children of God", and booked a normal visit. Here two different AIs write down every call. When they don't match, the line asks again instead of guessing. [Listen to the calls](https://serhii-kucherenko.github.io/clinic-line/).
-
-<a href="https://serhii-kucherenko.github.io/clinic-line/">
-  <img src="https://raw.githubusercontent.com/serhii-kucherenko/clinic-line/main/docs/first-screen.png" width="100%" alt="Three message slips for the same call: what the caller said, what one phone AI wrote down, stamped lost and nobody knows, and the clinic line, which noticed that it can't hear.">
-</a>
-
-<sub>The calls are practice consultations played by doctors and volunteers. Plumbline tests every change to the line.</sub>
 
 ## Also worked on
 
